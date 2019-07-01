@@ -1,5 +1,7 @@
 # Project Roadmap
 
+This wiki page is out-of-date and will not be updated. Roadmap is better tracked on [Releases](https://github.com/chakian/expense-tracker-web-ui/releases) page.
+
 ### :ballot_box_with_check: Version [ 0.1 ]  
 Release Date: 2019-06-09
 
