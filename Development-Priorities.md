@@ -1,0 +1,15 @@
+- Use the new template all around the app
+- Category overhaul.
+  - Flag categories as income/expense.
+  - Create a hierarchy mechanism for the categories.
+- Account overhaul
+  - Create main account types (Cash, Bank account, Credit card... etc)
+  - Personally created accounts will have an account type
+- Reports
+  - Show sum of the current month on dashboard
+  - Add basic report page to display estimated/actual budget amounts
+- Transaction overhaul
+  - Possible duplicate check
+  - Frequently used transactions (save as template)
+- Bank integrations
+- User settings & preferences
